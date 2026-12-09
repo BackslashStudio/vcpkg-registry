@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO BackslashStudio/sextant
     REF "v${VERSION}"
-    SHA512 7bfe18676c434093b120c0f96b5be31a70a77d4ada6504b92fcefa9b9d0c0a425f41a0fb4f6068cbd27d533002fddb6b7fd06ece4043d845ce1daf00c4607aaf
+    SHA512 2134bccd1529a039e79086a4bfdca48cb7a78aef4ef5646c5a0ad4be9cc7ebf6b344e2fa46dcc06117b8328d327c9497459e76f25282e016dfc86f612a1107a0
     HEAD_REF main
 )
 
